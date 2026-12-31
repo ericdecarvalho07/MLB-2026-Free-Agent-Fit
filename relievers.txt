@@ -1,0 +1,11 @@
+Jason_Adam R 4.85 15.5 7.0 1.31 35 -0.2
+Shawn_Armstrong R 4.43 22.1 12.3 1.02 36 0.0
+Fernando_Cruz R 4.18 28.6 13.7 1.15 36 0.4
+Raisel_Iglesias R 3.17 26.8 7.1 0.90 36 1.1
+Ryne_Stanek R 4.52 24.3 12.0 1.29 35 0.0
+Blake_Treinen R 3.74 23.8 10.0 0.91 38 0.3
+Jose_Alvarado L 3.82 25.6 11.4 0.77 31 0.6
+AJ_Minter L 4.46 22.0 4.3 1.77 33 0.1
+Sean_Newcomb L 3.21 22.6 9.1 0.40 33 1.7
+Taylor_Rogers L 4.18 19.6 11.2 0.75 36 0.2
+Gregory_Soto L 3.32 27.7 10.2 0.67 31 1.3
