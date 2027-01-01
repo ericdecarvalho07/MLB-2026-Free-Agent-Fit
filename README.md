@@ -34,6 +34,8 @@ Player WAR and team wins are used for the playoff estimate. Position player stat
 | Randy Arozarena (LF) | Cubs, +26.0 points |
 | Casey Mize (SP) | Red Sox, +13.2 points |
 
+**[View the interactive dashboard](https://public.tableau.com/app/profile/eric.de.carvalho/viz/MLB2026FreeAgentsAnalysisTeamRecommendationModel/Dashboard1#1)**
+
 ## How to run it
 
 You need Python 3 and `stdio.py` and `instream.py` from the [stdlib-python](https://introcs.cs.princeton.edu/python/code/) library by Sedgewick, Wayne and Dondero.
